@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "home": {
+      "title": "Clinique Ennasr Chlef | Private clinic open 24 hours",
+      "description": "Private clinic in Chlef, Algeria, open 24 hours a day, 7 days a week: emergencies, maternity, paediatrics, cardiology, surgery, orthopaedics and laboratory."
+    },
+    "about": {
+      "title": "About the clinic",
+      "description": "Get to know Clinique Ennasr Chlef: our mission, our values and how we look after every patient, day and night."
+    },
+    "specialities": {
+      "title": "Medical specialities",
+      "description": "Obstetrics and gynaecology, paediatrics, neonatal care, cardiac tests, orthopaedics, general surgery and laboratory at Clinique Ennasr Chlef."
+    },
+    "team": {
+      "title": "Doctors and medical team",
+      "description": "Doctors and midwives at Clinique Ennasr Chlef by speciality, with the weekly midwife schedule."
+    },
+    "technology": {
+      "title": "Equipment and technology",
+      "description": "Ultrasound, ECG, phototherapy, incubators, operating room and intensive care: the equipment at Clinique Ennasr Chlef, clearly explained."
+    },
+    "partners": {
+      "title": "Partners and agreements",
+      "description": "Partners and agreements of Clinique Ennasr Chlef, and how to check your cover before you visit."
+    },
+    "quality": {
+      "title": "Quality and accreditations",
+      "description": "What Clinique Ennasr Chlef commits to on quality of care, patient safety and hygiene."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Rooms, maternity, operating room, laboratory and reception: Clinique Ennasr Chlef in pictures."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "description": "Opening hours, appointments, emergencies, address and insurance: answers to the questions Clinique Ennasr Chlef hears most."
+    },
+    "contact": {
+      "title": "Contact and directions",
+      "description": "Call Clinique Ennasr Chlef at any hour on 0558 42 42 42 or 020 65 31 31. Address and directions."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "specialities": "Specialities",
+    "team": "Medical team",
+    "technology": "Equipment",
+    "partners": "Partners",
+    "quality": "Quality",
+    "gallery": "Gallery",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "main": "Main navigation",
+    "more": "More",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content",
+    "language": "Language",
+    "breadcrumb": "Breadcrumb",
+    "themeToDark": "Switch to dark mode",
+    "themeToLight": "Switch to light mode",
+    "logoHome": "Clinique Ennasr Chlef, home"
+  },
+  "common": {
+    "call": "Call now",
+    "callShort": "Call",
+    "callNumber": "Call {number}",
+    "whatsapp": "WhatsApp",
+    "whatsappLabel": "Message the clinic on WhatsApp",
+    "whatsappGreeting": "Hello, I would like some information from Clinique Ennasr Chlef.",
+    "emergency": "Emergencies 24/7",
+    "backToTop": "Back to top",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening hours",
+    "hoursValue": "24 hours a day, 7 days a week",
+    "directions": "Get directions",
+    "newTab": "(opens in a new tab)",
+    "stockImage": "Illustrative image",
+    "learnMore": "Learn more",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "quickActions": "Quick contact"
+  },
+  "cta": {
+    "title": "A question or an emergency? We answer.",
+    "text": "The clinic is open day and night. One call is enough to reach the right department."
+  },
+  "home": {
+    "heroTitle": "Medical Excellence, Dedicated to Your Care",
+    "heroText": "Maternity, paediatrics, cardiology, surgery and laboratory together in one clinic, in the Hay Ennasr district of Chlef.",
+    "quick": {
+      "title": "At a glance",
+      "emergencyTitle": "Emergencies",
+      "emergencyText": "Open 24 hours, 7 days a week",
+      "addressTitle": "Where to find us",
+      "servicesTitle": "Medical services",
+      "servicesText": "{count} specialities and services",
+      "contactTitle": "Reach us"
+    },
+    "about": {
+      "title": "A clinic that keeps watch at every hour",
+      "text": "Clinique Ennasr stands by the families of Chlef at the moments that matter: a birth, a sick child, an operation, a test that brings worry. Our doors never close.",
+      "missionTitle": "Our mission",
+      "missionText": "To give every patient sound care, explained clearly and delivered with respect.",
+      "philosophyTitle": "Our approach",
+      "philosophyText": "Listen first. Explain next. Always care with the same attention.",
+      "link": "Discover the clinic"
+    },
+    "specialities": {
+      "title": "Find the right department",
+      "text": "Our specialities, grouped by what brings you here.",
+      "link": "See all specialities"
+    },
+    "team": {
+      "title": "A midwife here every day",
+      "text": "Three midwives take turns through the week to look after mothers. Here is who will welcome you, day by day.",
+      "link": "See the medical team"
+    },
+    "technology": {
+      "title": "Equipment that supports diagnosis and care",
+      "text": "Pick a piece of equipment to see what it is for.",
+      "link": "See the equipment"
+    },
+    "why": {
+      "title": "Why choose Ennasr",
+      "items": {
+        "availability": {
+          "title": "Open day and night",
+          "text": "You can reach us and walk in 24 hours a day, 7 days a week, weekends and public holidays included."
+        },
+        "professionals": {
+          "title": "Qualified professionals",
+          "text": "Doctors, midwives and nursing staff work together around your case."
+        },
+        "technology": {
+          "title": "Modern technology",
+          "text": "Imaging, cardiac tests, operating room and laboratory on a single site."
+        },
+        "speed": {
+          "title": "Prompt attention",
+          "text": "From the moment you arrive, you are guided to the department you need."
+        },
+        "comfort": {
+          "title": "Patient comfort",
+          "text": "An attentive welcome and a calm setting for you and those with you."
+        },
+        "safety": {
+          "title": "Hygiene and safety",
+          "text": "Clean spaces and safe care guide everything we do."
+        }
+      }
+    },
+    "stats": {
+      "title": "The clinic in figures",
+      "hours": "hours a day, without a break",
+      "days": "days a week",
+      "services": "medical specialities and services",
+      "midwives": "midwives on rotation",
+      "patients": "satisfied patients",
+      "doctors": "specialist doctors"
+    },
+    "gallery": {
+      "title": "A look at the spaces",
+      "link": "Open the gallery"
+    }
+  },
+  "about": {
+    "title": "A clinic close to you, day and night",
+    "intro": "Based in Hay Ennasr, Clinique Ennasr brings maternity, paediatrics, cardiology, surgery and laboratory services together in Chlef.",
+    "storyTitle": "Caring starts with being there",
+    "story1": "A birth does not pick its hour. Neither does a child’s fever. That is why the clinic runs around the clock, with a team ready to receive and guide you.",
+    "story2": "Having several specialities under one roof saves unnecessary journeys: consultation, examination and lab tests can follow one another in the same place.",
+    "missionTitle": "Mission",
+    "missionText": "To offer the people of Chlef and the surrounding region quality care at any hour, with respect for every person.",
+    "visionTitle": "Vision",
+    "visionText": "To be the clinic families turn to with confidence at every stage of life.",
+    "valuesTitle": "What guides our work",
+    "values": {
+      "respect": {
+        "title": "Respect",
+        "text": "We protect the dignity, privacy and confidentiality of every patient."
+      },
+      "listening": {
+        "title": "Listening",
+        "text": "We take the time to hear your questions and answer them in plain words."
+      },
+      "rigour": {
+        "title": "Rigour",
+        "text": "Every procedure follows a careful process, from arrival to follow-up."
+      },
+      "solidarity": {
+        "title": "Teamwork",
+        "text": "Our specialities talk to one another so that your care stays joined up."
+      }
+    },
+    "patientTitle": "Patients at the centre",
+    "patientText": "Before a test or an operation, you know what will happen and why. Your family is welcome, and there is always room for your questions.",
+    "patientPoints": [
+      "Clear explanations before every procedure",
+      "Respect for your privacy",
+      "Special attention to mothers and newborns"
+    ],
+    "excellenceTitle": "High medical standards",
+    "excellenceText": "Good care depends on skilled people, reliable equipment and attention to detail. We work on all three together.",
+    "infraTitle": "Facilities and environment",
+    "infraText": "Operating room, intensive care, incubators, phototherapy, ultrasound, ECG and laboratory: the means to care for you are gathered in the clinic.",
+    "infraLink": "See the equipment",
+    "teamTitle": "The medical team",
+    "teamText": "Specialist doctors, midwives and nursing staff take turns to keep the clinic staffed at all times.",
+    "teamLink": "Meet the team",
+    "availabilityTitle": "Always open",
+    "availabilityText": "24 hours a day, 7 days a week. Call before you come if you can, and we will prepare for your arrival."
+  },
+  "specialities": {
+    "title": "Medical specialities",
+    "intro": "Open a department to see what it covers and how to prepare for your visit.",
+    "groups": {
+      "family": {
+        "title": "Mother and child",
+        "text": "From pregnancy to a child’s early years."
+      },
+      "heart": {
+        "title": "Heart",
+        "text": "Observing, measuring and monitoring heart activity."
+      },
+      "surgery": {
+        "title": "Surgery, bones and joints",
+        "text": "From consultation to operation and follow-up."
+      },
+      "diagnosis": {
+        "title": "Laboratory",
+        "text": "Biological tests that help inform a diagnosis."
+      }
+    },
+    "jump": "Jump to a category",
+    "covers": "What this speciality covers",
+    "coversNote": "This list is for general information. Contact the clinic to confirm that a specific procedure is available.",
+    "prepare": "Prepare for your visit",
+    "askTitle": "Talk to the clinic",
+    "askText": "For an appointment or a question about this department, call us at any hour.",
+    "related": "In the same category",
+    "all": "All specialities",
+    "disclaimer": "This information is general and does not replace medical advice. In an emergency, call the clinic or come in without delay."
+  },
+  "team": {
+    "title": "Doctors and medical team",
+    "intro": "Find a professional by speciality and see when each midwife is on duty.",
+    "doctorsTitle": "Our doctors",
+    "filterLabel": "Filter by speciality",
+    "filters": {
+      "all": "All",
+      "gynecology": "Gynaecology",
+      "paediatrics": "Paediatrics",
+      "surgery": "Surgery",
+      "cardiology": "Cardiology",
+      "orthopaedics": "Orthopaedics"
+    },
+    "results": "{count, plural, =0 {No profiles} one {# profile} other {# profiles}}",
+    "placeholderBadge": "Profile to be completed",
+    "placeholderName": "Doctor’s name",
+    "placeholderText": "Details for this doctor will be published once the clinic has approved them.",
+    "daysLabel": "Working days",
+    "daysUnknown": "Please confirm by phone",
+    "qualifications": "Qualifications",
+    "profile": "Biography",
+    "empty": "Doctor profiles will be published soon. Call the clinic to find out who is available.",
+    "midwivesTitle": "Midwife schedule",
+    "midwivesText": "Three midwives take turns from Saturday to Thursday. Fridays are shared between them.",
+    "midwife": "Midwife",
+    "today": "Today",
+    "shared": "Shared duty",
+    "sharedText": "Friday, duty shared between the three midwives",
+    "days": {
+      "sat": "Saturday",
+      "sun": "Sunday",
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday"
+    }
+  },
+  "technology": {
+    "title": "Equipment and technology",
+    "intro": "What our equipment is for, and what to expect from each test or type of care.",
+    "purpose": "Medical purpose",
+    "patient": "For the patient",
+    "choose": "Choose a piece of equipment"
+  },
+  "partners": {
+    "title": "Partners & Agreements",
+    "intro": "Check your cover before you visit with a single call.",
+    "listTitle": "Our partners",
+    "pending": "The official list of partner organisations is being confirmed. The spaces below will be replaced with the logos of confirmed partners.",
+    "pendingHidden": "The official list of partner organisations will be published once confirmed. Until then, call the clinic to ask about current agreements.",
+    "placeholder": "Partner logo to come",
+    "pause": "Pause the carousel",
+    "play": "Resume the carousel",
+    "howTitle": "Before your appointment",
+    "steps": [
+      {
+        "title": "Call the clinic",
+        "text": "Tell us who your insurer is and which department you need."
+      },
+      {
+        "title": "Ask which documents to bring",
+        "text": "The team will tell you what is required in your situation."
+      },
+      {
+        "title": "Come with your file",
+        "text": "Bring your ID, your insurance card and your prescriptions."
+      }
+    ],
+    "becomeTitle": "Do you represent an organisation?",
+    "becomeText": "To discuss an agreement with the clinic, write to us or give us a call.",
+    "becomeCta": "Email the clinic"
+  },
+  "quality": {
+    "title": "Quality and accreditations",
+    "intro": "What we commit to every day, and what counts as official certification.",
+    "commitmentsTitle": "Our commitments",
+    "commitmentsText": "These are internal working principles, not certifications issued by an outside body.",
+    "items": {
+      "medical": {
+        "title": "Medical quality",
+        "text": "Care based on a careful look at each situation.",
+        "points": [
+          "Inform patients before every procedure",
+          "Follow up after treatment",
+          "Keep specialities in conversation"
+        ]
+      },
+      "safety": {
+        "title": "Patient safety",
+        "text": "Preventing risk at each step of care.",
+        "points": [
+          "Check the patient’s identity and file",
+          "Monitor before, during and after an operation",
+          "Listen to concerns from patients and families"
+        ]
+      },
+      "hygiene": {
+        "title": "Health standards",
+        "text": "Hygiene is a condition of care, not a detail.",
+        "points": [
+          "Hand hygiene",
+          "Cleaning and disinfection of all areas",
+          "Extra vigilance in surgery and neonatal care"
+        ]
+      },
+      "staff": {
+        "title": "Qualified staff",
+        "text": "Health professionals at the service of patients.",
+        "points": [
+          "Clear division of responsibilities",
+          "Continuous presence, day and night",
+          "Teamwork"
+        ]
+      }
+    },
+    "certTitle": "Official certifications",
+    "certEmpty": "No certification is displayed at present. Only official, verified documents will be published here.",
+    "certAsk": "For any question about the clinic’s licences or approvals, contact us directly.",
+    "issuedBy": "Issued by {issuer}, {year}"
+  },
+  "gallery": {
+    "title": "The clinic in pictures",
+    "intro": "Browse the spaces by category.",
+    "notice": "Photos marked “Illustrative image” do not show the clinic’s premises. They will be replaced with real photographs.",
+    "filterLabel": "Filter images",
+    "categories": {
+      "all": "All",
+      "rooms": "Rooms",
+      "equipment": "Equipment",
+      "operating": "Operating room",
+      "reception": "Reception",
+      "maternity": "Maternity",
+      "laboratory": "Laboratory"
+    },
+    "open": "Enlarge: {title}",
+    "close": "Close",
+    "previous": "Previous image",
+    "next": "Next image",
+    "counter": "{current} of {total}",
+    "dialog": "Image viewer"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "intro": "Useful answers before you visit or call.",
+    "search": "Search the questions",
+    "searchPlaceholder": "Hours, emergencies, address...",
+    "clear": "Clear search",
+    "count": "{count, plural, =0 {No questions found} one {# question} other {# questions}}",
+    "none": "No answer matches your search. Try another word, or call the clinic: we answer at any hour.",
+    "items": [
+      {
+        "q": "What are the opening hours?",
+        "a": "The clinic is open 24 hours a day, 7 days a week, including weekends and public holidays."
+      },
+      {
+        "q": "How can I make an appointment?",
+        "a": "Call 0558 42 42 42 or 020 65 31 31 at any hour. An appointment is final once the clinic confirms it."
+      },
+      {
+        "q": "Does the clinic provide emergency services?",
+        "a": "Yes, emergencies are received 24 hours a day, 7 days a week. If you can, call on your way so the team can prepare for your arrival."
+      },
+      {
+        "q": "Where is the clinic located?",
+        "a": "The clinic is at Hay Ennasr - Radar - Zone 11 - Chlef, Algeria. The Contact page has a link to directions."
+      },
+      {
+        "q": "What insurance arrangements are accepted?",
+        "a": "Agreements can change. Call the clinic before you visit with the name of your insurer and the department you need, and we will confirm the terms of cover."
+      }
+    ],
+    "moreTitle": "Can’t find your question?",
+    "moreText": "Call us, we answer at any hour."
+  },
+  "contact": {
+    "title": "Contact and directions",
+    "intro": "Calling is the fastest way to reach us. We answer 24 hours a day, 7 days a week.",
+    "phoneTitle": "By phone",
+    "whatsappTitle": "On WhatsApp",
+    "whatsappText": "For a simple question or an appointment.",
+    "emailTitle": "By email",
+    "emailText": "For requests that are not urgent.",
+    "followTitle": "Follow the clinic",
+    "locationTitle": "Getting here",
+    "openMaps": "Open in Google Maps",
+    "loadMap": "Show the map",
+    "mapNote": "The map is provided by Google and loads only when you ask for it.",
+    "mapTitle": "Google Maps search for Clinique Ennasr in Chlef",
+    "emergencyTitle": "Is it an emergency?",
+    "emergencyText": "Call straight away or come directly to the clinic."
+  },
+  "footer": {
+    "tagline": "A private clinic in Chlef, open day and night.",
+    "clinic": "The clinic",
+    "care": "Your care",
+    "contact": "Contact",
+    "disclaimer": "The information on this site is general and does not replace a medical consultation.",
+    "rights": "© {year} Clinique Ennasr Chlef. All rights reserved.",
+    "stockNote": "Some photos are illustrative and do not show the clinic’s premises."
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The link may be old or incomplete. Go back to the home page or call the clinic.",
+    "home": "Back to home"
+  }
+}

@@ -1,0 +1,228 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* ---------- Design tokens ---------- */
+:root {
+  /* Brand constants */
+  --c-indigo: #2f2d82;
+  --c-teal: #4abbb5;
+  --c-violet: #6564a2;
+  --c-navy: #15143f;
+
+  /* Light theme */
+  --bg: #fafbfe;
+  --surface: #ffffff;
+  --tint: #edf1fa;
+  --ink: #15143f;
+  --muted: #53547c;
+  --line: #d9dfef;
+  --control: #7c80a6;
+  --primary: var(--c-indigo);
+  --primary-hover: #24226a;
+  --on-primary: #ffffff;
+  --accent-ink: #146a66;
+  --accent-soft: #dcf3f1;
+  --night: #15143f;
+  --night-2: #2f2d82;
+  --glass: rgb(255 255 255 / 0.82);
+  --danger: #b3261e;
+  --lift: 0 18px 48px -20px rgb(47 45 130 / 0.32);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #0d0c27;
+  --surface: #17163c;
+  --tint: #131233;
+  --ink: #f1f2fc;
+  --muted: #b5b7db;
+  --line: #2f2e63;
+  --control: #7f80b8;
+  --primary: #5cc9c3;
+  --primary-hover: #7ad8d3;
+  --on-primary: #0d0c27;
+  --accent-ink: #7dd9d3;
+  --accent-soft: #17403f;
+  --night: #181746;
+  --night-2: #2c2a7a;
+  --glass: rgb(19 18 51 / 0.84);
+  --danger: #ffb4ab;
+  --lift: 0 18px 48px -20px rgb(0 0 0 / 0.7);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-tint: var(--tint);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-night: var(--night);
+  --color-night-2: var(--night-2);
+  --color-danger: var(--danger);
+  --color-indigo: var(--c-indigo);
+  --color-teal: var(--c-teal);
+  --color-violet: var(--c-violet);
+  --color-navy: var(--c-navy);
+  --shadow-lift: var(--lift);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+  --breakpoint-xs: 26rem;
+  --breakpoint-3xl: 110rem;
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    --font-body: var(--font-latin-text), system-ui, sans-serif;
+    --font-heading: var(--font-latin-display), system-ui, sans-serif;
+    scroll-padding-top: 6.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  html[lang='ar'] {
+    --font-body: var(--font-arabic), system-ui, sans-serif;
+    --font-heading: var(--font-arabic), system-ui, sans-serif;
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.65;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+  html[lang='ar'] body { line-height: 1.8; }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  html[lang='ar'] :is(h1, h2, h3, h4) { line-height: 1.4; letter-spacing: 0; }
+  p { text-wrap: pretty; }
+  button, summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--c-teal); outline-offset: 3px; border-radius: 6px; }
+  .on-light :focus-visible, [data-theme='light'] main :focus-visible { outline-color: var(--c-indigo); }
+  [data-theme] .on-night :focus-visible { outline-color: #8fe3de; }
+  ::selection { background: var(--c-teal); color: var(--c-navy); }
+}
+
+/* ---------- Components ---------- */
+@layer components {
+  .shell { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: clamp(1.125rem, 4vw, 3rem); }
+  .section { padding-block: clamp(4rem, 9vw, 8rem); }
+  .h-hero { font-size: clamp(2.35rem, 1.3rem + 4.4vw, 5.25rem); line-height: 1.03; }
+  html[lang='ar'] .h-hero { font-size: clamp(2.1rem, 1.3rem + 3.5vw, 4.5rem); line-height: 1.35; }
+  .h-page { font-size: clamp(2.1rem, 1.4rem + 3vw, 4rem); }
+  html[lang='ar'] .h-page { font-size: clamp(1.95rem, 1.4rem + 2.4vw, 3.4rem); }
+  .h-section { font-size: clamp(1.75rem, 1.25rem + 2vw, 3rem); }
+  html[lang='ar'] .h-section { font-size: clamp(1.65rem, 1.25rem + 1.6vw, 2.6rem); }
+  .lead { font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem); color: var(--muted); max-width: 38rem; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+    min-height: 3.25rem; padding: 0.75rem 1.6rem; border-radius: 999px;
+    font-weight: 600; line-height: 1.25; text-align: center;
+    transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.25s var(--ease-out-soft);
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn svg { width: 1.2rem; height: 1.2rem; flex: none; }
+  .btn-primary { background: var(--primary); color: var(--on-primary); }
+  .btn-primary:hover { background: var(--primary-hover); }
+  .btn-teal { background: var(--c-teal); color: var(--c-navy); }
+  .btn-teal:hover { background: #6fd3cd; }
+  .btn-outline { border: 1.5px solid var(--control); color: var(--ink); }
+  .btn-outline:hover { background: var(--tint); }
+  .btn-ghost { border: 1.5px solid rgb(255 255 255 / 0.5); color: #fff; }
+  .btn-ghost:hover { background: rgb(255 255 255 / 0.14); border-color: #fff; }
+
+  .text-link {
+    display: inline-flex; min-height: 2.75rem; align-items: center; font-weight: 600; color: var(--primary);
+    text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em;
+    text-decoration-color: var(--c-teal); transition: text-underline-offset 0.25s;
+  }
+  .text-link:hover { text-underline-offset: 0.6em; }
+  .on-night .text-link { color: #fff; }
+
+  /* The arc corner: one large quarter circle taken from the logo's crescents. */
+  .arc { border-radius: 1.5rem; border-start-start-radius: clamp(5rem, 14vw, 11rem); overflow: hidden; }
+  .arc-end { border-radius: 1.5rem; border-end-end-radius: clamp(5rem, 14vw, 11rem); overflow: hidden; }
+
+  .chip {
+    min-height: 2.75rem; padding: 0.5rem 1.15rem; border-radius: 999px; font-weight: 600; font-size: 0.9375rem;
+    border: 1.5px solid var(--line); background: var(--surface); color: var(--ink);
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+  }
+  .chip:hover { border-color: var(--control); }
+  .chip[aria-pressed='true'] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+
+  .field {
+    width: 100%; min-height: 3.25rem; padding: 0.75rem 1rem; border-radius: 0.875rem;
+    background: var(--bg); color: var(--ink); border: 1.5px solid var(--control); font-size: 1rem;
+  }
+  .field::placeholder { color: var(--muted); }
+  .field[aria-invalid='true'] { border-color: var(--danger); border-width: 2px; }
+
+  .glass { background: var(--glass); backdrop-filter: blur(18px) saturate(1.5); -webkit-backdrop-filter: blur(18px) saturate(1.5); }
+  .night-bg {
+    background-color: var(--night);
+    background-image: radial-gradient(60rem 40rem at 85% 0%, color-mix(in srgb, var(--night-2) 85%, transparent), transparent 70%);
+  }
+  [dir='rtl'] .night-bg { background-image: radial-gradient(60rem 40rem at 15% 0%, color-mix(in srgb, var(--night-2) 85%, transparent), transparent 70%); }
+}
+
+/* Phone numbers keep left-to-right digit order inside Arabic text. */
+@utility num { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+@utility font-latin-num { font-family: var(--font-latin-display), system-ui, sans-serif; }
+@utility flip-rtl { &:where([dir='rtl'], [dir='rtl'] *) { transform: scaleX(-1); } }
+
+/* ---------- Motion ---------- */
+@keyframes logo-float { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-2.5px) scale(1.025); } }
+@keyframes logo-glow { 0%, 100% { opacity: 0.25; transform: scale(0.96); } 50% { opacity: 0.45; transform: scale(1.1); } }
+@keyframes arc-teal-in { from { transform: rotate(-150deg); opacity: 0; } }
+@keyframes arc-indigo-in { from { transform: rotate(150deg); opacity: 0; } }
+@keyframes arc-sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(4deg); } }
+@keyframes lens-in { from { clip-path: circle(12% at 50% 50%); } to { clip-path: circle(50% at 50% 50%); } }
+@keyframes pulse-line { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes wa-pulse { from { transform: scale(1); opacity: 0.55; } to { transform: scale(1.65); opacity: 0; } }
+@keyframes marquee { to { transform: translateX(calc(-1 * var(--marquee-shift, 50%))); } }
+@keyframes arc-reveal { from { clip-path: inset(0 0 55% 0 round 1.5rem); } to { clip-path: inset(0 0 0 0 round 0); } }
+@keyframes page-in { from { opacity: 0.35; transform: translateY(8px); } }
+@keyframes underline-in { from { transform: scaleX(0); } }
+
+.logo-float { animation: logo-float 6s ease-in-out infinite; }
+.logo-glow { opacity: 0.3; animation: logo-glow 6s ease-in-out infinite; }
+.arc-group { transform-box: view-box; transform-origin: 391px 400px; }
+.arc-teal { animation: arc-teal-in 1.5s var(--ease-out-soft) both; }
+.arc-indigo { animation: arc-indigo-in 1.5s var(--ease-out-soft) both; }
+/* On the whole <svg>, not a <g>, so the rotation stays on the compositor. */
+.arc-sway { transform-origin: 47.7% 48.8%; will-change: transform; animation: arc-sway 14s ease-in-out infinite; }
+.lens-in { animation: lens-in 1.2s var(--ease-out-soft) both; }
+.pulse-line { stroke-dasharray: 1; animation: pulse-line 3s 0.6s cubic-bezier(0.4, 0, 0.2, 1) both; }
+.wa-pulse { animation: wa-pulse 2.4s ease-out infinite; }
+.page-in { animation: page-in 0.45s var(--ease-out-soft); }
+.underline-in { animation: underline-in 0.45s var(--ease-out-soft); }
+
+/* Photos open as they enter the viewport. Browsers without scroll timelines show them as is. */
+@supports (animation-timeline: view()) {
+  .photo-reveal { animation: arc-reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .pulse-line { stroke-dasharray: none; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Theme change: the new theme opens in a circle from the toggle. */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }

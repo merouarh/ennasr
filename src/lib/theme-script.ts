@@ -1,0 +1,2 @@
+/** Runs before first paint: saved choice first, then the system preference. */
+export const themeScript = `(function(){var k='ennasr-theme',d=document.documentElement,m=matchMedia('(prefers-color-scheme: dark)');function s(){try{return localStorage.getItem(k)}catch(e){return null}}function a(){var t=s();d.dataset.theme=t==='dark'||t==='light'?t:(m.matches?'dark':'light')}a();m.addEventListener('change',a)})()`;

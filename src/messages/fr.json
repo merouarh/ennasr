@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "home": {
+      "title": "Clinique Ennasr Chlef | Clinique privée ouverte 24h/24",
+      "description": "Clinique privée à Chlef, ouverte 24h/24 et 7j/7 : urgences, maternité, pédiatrie, cardiologie, chirurgie, orthopédie et laboratoire d’analyses médicales."
+    },
+    "about": {
+      "title": "La clinique",
+      "description": "Découvrez la Clinique Ennasr Chlef : notre mission, nos valeurs et notre façon d’accompagner chaque patient, de jour comme de nuit."
+    },
+    "specialities": {
+      "title": "Spécialités médicales",
+      "description": "Gynécologie obstétrique, pédiatrie, néonatologie, exploration cardiaque, orthopédie, chirurgie générale et laboratoire à la Clinique Ennasr Chlef."
+    },
+    "team": {
+      "title": "Équipe médicale",
+      "description": "Les médecins et sages-femmes de la Clinique Ennasr Chlef, par spécialité, avec le planning hebdomadaire des sages-femmes."
+    },
+    "technology": {
+      "title": "Équipements et technologie",
+      "description": "Échographie, ECG, photothérapie, couveuses, bloc opératoire et réanimation : les équipements de la Clinique Ennasr Chlef expliqués simplement."
+    },
+    "partners": {
+      "title": "Accords et partenaires",
+      "description": "Accords et partenaires de la Clinique Ennasr Chlef, et comment vérifier votre prise en charge avant votre venue."
+    },
+    "quality": {
+      "title": "Qualité et accréditations",
+      "description": "Les engagements de la Clinique Ennasr Chlef en matière de qualité des soins, de sécurité des patients et d’hygiène."
+    },
+    "gallery": {
+      "title": "Galerie",
+      "description": "Chambres, maternité, bloc opératoire, laboratoire et accueil : la Clinique Ennasr Chlef en images."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "description": "Horaires, rendez-vous, urgences, adresse et prise en charge : les réponses aux questions les plus posées à la Clinique Ennasr Chlef."
+    },
+    "contact": {
+      "title": "Contact et accès",
+      "description": "Appelez la Clinique Ennasr Chlef au 0558 42 42 42 ou au 020 65 31 31, à toute heure. Adresse et itinéraire."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "La clinique",
+    "specialities": "Spécialités",
+    "team": "Équipe médicale",
+    "technology": "Équipements",
+    "partners": "Accords",
+    "quality": "Qualité",
+    "gallery": "Galerie",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "main": "Navigation principale",
+    "more": "Plus",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "breadcrumb": "Fil d’Ariane",
+    "themeToDark": "Activer le mode sombre",
+    "themeToLight": "Activer le mode clair",
+    "logoHome": "Clinique Ennasr Chlef, accueil"
+  },
+  "common": {
+    "call": "Appeler maintenant",
+    "callShort": "Appeler",
+    "callNumber": "Appeler le {number}",
+    "whatsapp": "WhatsApp",
+    "whatsappLabel": "Écrire à la clinique sur WhatsApp",
+    "whatsappGreeting": "Bonjour, je souhaite un renseignement auprès de la Clinique Ennasr Chlef.",
+    "emergency": "Urgences 24/7",
+    "backToTop": "Revenir en haut de la page",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "hours": "Horaires",
+    "hoursValue": "24h/24, 7j/7",
+    "directions": "Itinéraire",
+    "newTab": "(nouvel onglet)",
+    "stockImage": "Image d’illustration",
+    "learnMore": "En savoir plus",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "quickActions": "Contacts rapides"
+  },
+  "cta": {
+    "title": "Une question, une urgence ? Nous répondons.",
+    "text": "La clinique est ouverte jour et nuit. Un appel suffit pour être orienté vers le bon service."
+  },
+  "home": {
+    "heroTitle": "L’excellence médicale à votre service",
+    "heroText": "Maternité, pédiatrie, cardiologie, chirurgie et laboratoire réunis dans une même clinique, au cœur de Hay Ennasr à Chlef.",
+    "quick": {
+      "title": "L’essentiel",
+      "emergencyTitle": "Urgences",
+      "emergencyText": "Accueil 24h/24, 7j/7",
+      "addressTitle": "Où nous trouver",
+      "servicesTitle": "Services médicaux",
+      "servicesText": "{count} spécialités et services",
+      "contactTitle": "Nous joindre"
+    },
+    "about": {
+      "title": "Une clinique qui veille, à toute heure",
+      "text": "La Clinique Ennasr accompagne les familles de Chlef dans les moments qui comptent : une naissance, un enfant malade, une opération, un examen qui inquiète. Nos portes ne ferment jamais.",
+      "missionTitle": "Notre mission",
+      "missionText": "Offrir à chaque patient des soins sérieux, expliqués clairement et délivrés avec respect.",
+      "philosophyTitle": "Notre approche",
+      "philosophyText": "Écouter d’abord. Informer ensuite. Soigner toujours avec la même attention.",
+      "link": "Découvrir la clinique"
+    },
+    "specialities": {
+      "title": "Trouver le bon service",
+      "text": "Nos spécialités, regroupées selon ce qui vous amène.",
+      "link": "Voir toutes les spécialités"
+    },
+    "team": {
+      "title": "Une sage-femme présente chaque jour",
+      "text": "Trois sages-femmes se relaient toute la semaine auprès des mamans. Voici qui vous accueille, jour par jour.",
+      "link": "Voir l’équipe médicale"
+    },
+    "technology": {
+      "title": "Des équipements au service du diagnostic et des soins",
+      "text": "Choisissez un équipement pour comprendre à quoi il sert.",
+      "link": "Voir les équipements"
+    },
+    "why": {
+      "title": "Pourquoi choisir Ennasr",
+      "items": {
+        "availability": {
+          "title": "Ouverte jour et nuit",
+          "text": "La clinique reste joignable et accessible 24h/24, 7j/7, week-ends et jours fériés compris."
+        },
+        "professionals": {
+          "title": "Des professionnels qualifiés",
+          "text": "Médecins, sages-femmes et personnel soignant travaillent ensemble autour de votre dossier."
+        },
+        "technology": {
+          "title": "Des technologies modernes",
+          "text": "Imagerie, exploration cardiaque, bloc opératoire et laboratoire réunis sur un même site."
+        },
+        "speed": {
+          "title": "Une prise en charge rapide",
+          "text": "Vous êtes orienté dès votre arrivée vers le service qui correspond à votre besoin."
+        },
+        "comfort": {
+          "title": "Le confort du patient",
+          "text": "Un accueil attentif et un environnement calme pour vous et vos accompagnants."
+        },
+        "safety": {
+          "title": "Hygiène et sécurité",
+          "text": "La propreté des lieux et la sécurité des soins guident chaque geste."
+        }
+      }
+    },
+    "stats": {
+      "title": "La clinique en chiffres",
+      "hours": "heures sur 24, sans interruption",
+      "days": "jours sur 7",
+      "services": "spécialités et services médicaux",
+      "midwives": "sages-femmes en relais",
+      "patients": "patients satisfaits",
+      "doctors": "médecins spécialistes"
+    },
+    "gallery": {
+      "title": "Aperçu des espaces",
+      "link": "Ouvrir la galerie"
+    }
+  },
+  "about": {
+    "title": "Une clinique proche de vous, jour et nuit",
+    "intro": "Située à Hay Ennasr, la Clinique Ennasr réunit à Chlef la maternité, la pédiatrie, la cardiologie, la chirurgie et le laboratoire.",
+    "storyTitle": "Prendre soin, c’est d’abord être là",
+    "story1": "Un accouchement ne choisit pas son heure. Une fièvre d’enfant non plus. C’est pourquoi la clinique fonctionne en continu, avec une équipe prête à accueillir et à orienter.",
+    "story2": "Réunir plusieurs spécialités sous un même toit évite les déplacements inutiles : la consultation, l’examen et l’analyse peuvent s’enchaîner au même endroit.",
+    "missionTitle": "Mission",
+    "missionText": "Proposer aux habitants de Chlef et de sa région des soins de qualité, accessibles à toute heure, dans le respect de chaque personne.",
+    "visionTitle": "Vision",
+    "visionText": "Être la clinique vers laquelle les familles se tournent avec confiance, à chaque étape de la vie.",
+    "valuesTitle": "Ce qui guide notre travail",
+    "values": {
+      "respect": {
+        "title": "Respect",
+        "text": "La dignité, l’intimité et la confidentialité de chaque patient sont protégées."
+      },
+      "listening": {
+        "title": "Écoute",
+        "text": "Nous prenons le temps d’entendre vos questions et d’y répondre avec des mots simples."
+      },
+      "rigour": {
+        "title": "Rigueur",
+        "text": "Chaque acte suit une démarche attentive, de l’accueil jusqu’au suivi."
+      },
+      "solidarity": {
+        "title": "Esprit d’équipe",
+        "text": "Les spécialités échangent entre elles pour vous proposer un parcours cohérent."
+      }
+    },
+    "patientTitle": "Le patient au centre",
+    "patientText": "Avant un examen ou une intervention, vous savez ce qui va se passer et pourquoi. Vos proches sont accueillis, vos questions ont leur place.",
+    "patientPoints": [
+      "Des explications claires avant chaque acte",
+      "Le respect de votre intimité",
+      "Une attention particulière aux mères et aux nouveau-nés"
+    ],
+    "excellenceTitle": "L’exigence médicale",
+    "excellenceText": "La qualité d’un soin tient à la compétence de ceux qui le donnent, à la fiabilité des équipements et à l’attention portée aux détails. Nous travaillons ces trois points ensemble.",
+    "infraTitle": "Infrastructure et environnement",
+    "infraText": "Bloc opératoire, réanimation, couveuses, photothérapie, échographie, ECG et laboratoire : les moyens nécessaires sont regroupés dans la clinique.",
+    "infraLink": "Voir les équipements",
+    "teamTitle": "L’équipe médicale",
+    "teamText": "Médecins spécialistes, sages-femmes et personnel soignant se relaient pour assurer une présence continue.",
+    "teamLink": "Rencontrer l’équipe",
+    "availabilityTitle": "Toujours ouverte",
+    "availabilityText": "24 heures sur 24, 7 jours sur 7. Appelez avant de venir si vous le pouvez : nous préparons votre arrivée."
+  },
+  "specialities": {
+    "title": "Spécialités médicales",
+    "intro": "Consultez chaque service pour savoir ce qu’il recouvre et comment préparer votre venue.",
+    "groups": {
+      "family": {
+        "title": "Mère et enfant",
+        "text": "De la grossesse aux premières années de l’enfant."
+      },
+      "heart": {
+        "title": "Cœur",
+        "text": "Observer, mesurer et suivre l’activité cardiaque."
+      },
+      "surgery": {
+        "title": "Chirurgie et appareil locomoteur",
+        "text": "De la consultation à l’intervention, puis au suivi."
+      },
+      "diagnosis": {
+        "title": "Analyses",
+        "text": "Des examens biologiques pour éclairer le diagnostic."
+      }
+    },
+    "jump": "Aller à une catégorie",
+    "covers": "Ce que recouvre cette spécialité",
+    "coversNote": "Liste donnée à titre d’information. Contactez la clinique pour confirmer la disponibilité d’un acte précis.",
+    "prepare": "Préparer votre venue",
+    "askTitle": "Parler à la clinique",
+    "askText": "Pour un rendez-vous ou une question sur ce service, appelez-nous à toute heure.",
+    "related": "Dans la même catégorie",
+    "all": "Toutes les spécialités",
+    "disclaimer": "Ces informations sont générales et ne remplacent pas l’avis d’un médecin. En cas d’urgence, appelez la clinique ou rendez-vous sur place sans attendre."
+  },
+  "team": {
+    "title": "Médecins et équipe médicale",
+    "intro": "Trouvez un professionnel par spécialité, et consultez la présence des sages-femmes.",
+    "doctorsTitle": "Nos médecins",
+    "filterLabel": "Filtrer par spécialité",
+    "filters": {
+      "all": "Tous",
+      "gynecology": "Gynécologie",
+      "paediatrics": "Pédiatrie",
+      "surgery": "Chirurgie",
+      "cardiology": "Cardiologie",
+      "orthopaedics": "Orthopédie"
+    },
+    "results": "{count, plural, =0 {Aucun profil} one {# profil} other {# profils}}",
+    "placeholderBadge": "Profil à compléter",
+    "placeholderName": "Nom du médecin",
+    "placeholderText": "Les informations de ce praticien seront publiées après validation par la clinique.",
+    "daysLabel": "Jours de présence",
+    "daysUnknown": "À confirmer par téléphone",
+    "qualifications": "Qualifications",
+    "profile": "Biographie",
+    "empty": "Les profils des médecins seront publiés prochainement. Appelez la clinique pour connaître les praticiens présents.",
+    "midwivesTitle": "Planning des sages-femmes",
+    "midwivesText": "Trois sages-femmes se relaient du samedi au jeudi. Le vendredi est assuré à tour de rôle.",
+    "midwife": "Sage-femme",
+    "today": "Aujourd’hui",
+    "shared": "Garde partagée",
+    "sharedText": "Vendredi, garde partagée entre les trois sages-femmes",
+    "days": {
+      "sat": "Samedi",
+      "sun": "Dimanche",
+      "mon": "Lundi",
+      "tue": "Mardi",
+      "wed": "Mercredi",
+      "thu": "Jeudi",
+      "fri": "Vendredi"
+    }
+  },
+  "technology": {
+    "title": "Équipements et technologie",
+    "intro": "À quoi servent nos équipements, et ce que vous pouvez attendre de chaque examen ou prise en charge.",
+    "purpose": "Utilité médicale",
+    "patient": "Pour le patient",
+    "choose": "Choisir un équipement"
+  },
+  "partners": {
+    "title": "Accords & Partenaires",
+    "intro": "Vérifiez votre prise en charge avant votre venue, en un appel.",
+    "listTitle": "Nos partenaires",
+    "pending": "La liste officielle des organismes conventionnés est en cours de validation. Les emplacements ci-dessous seront remplacés par les logos des partenaires confirmés.",
+    "pendingHidden": "La liste officielle des organismes conventionnés sera publiée après validation. En attendant, appelez la clinique pour connaître les accords en vigueur.",
+    "placeholder": "Logo partenaire à venir",
+    "pause": "Mettre le défilement en pause",
+    "play": "Reprendre le défilement",
+    "howTitle": "Avant votre rendez-vous",
+    "steps": [
+      {
+        "title": "Appelez la clinique",
+        "text": "Indiquez votre organisme d’assurance ou votre mutuelle et le service concerné."
+      },
+      {
+        "title": "Demandez les documents à fournir",
+        "text": "L’équipe vous précise les pièces nécessaires selon votre situation."
+      },
+      {
+        "title": "Venez avec votre dossier",
+        "text": "Apportez votre pièce d’identité, votre carte d’assuré et vos ordonnances."
+      }
+    ],
+    "becomeTitle": "Vous représentez un organisme ?",
+    "becomeText": "Pour étudier un accord avec la clinique, écrivez-nous ou appelez-nous.",
+    "becomeCta": "Écrire à la clinique"
+  },
+  "quality": {
+    "title": "Qualité et accréditations",
+    "intro": "Ce à quoi nous nous engageons au quotidien, et ce qui relève de certifications officielles.",
+    "commitmentsTitle": "Nos engagements",
+    "commitmentsText": "Il s’agit de principes de travail internes, et non de certifications délivrées par un organisme.",
+    "items": {
+      "medical": {
+        "title": "Qualité médicale",
+        "text": "Des soins fondés sur l’examen attentif de chaque situation.",
+        "points": [
+          "Informer le patient avant chaque acte",
+          "Assurer un suivi après les soins",
+          "Faire dialoguer les spécialités"
+        ]
+      },
+      "safety": {
+        "title": "Sécurité des patients",
+        "text": "Prévenir les risques à chaque étape du parcours.",
+        "points": [
+          "Vérifier l’identité et le dossier du patient",
+          "Surveiller avant, pendant et après une intervention",
+          "Écouter les signalements des patients et des proches"
+        ]
+      },
+      "hygiene": {
+        "title": "Normes sanitaires",
+        "text": "L’hygiène est une condition du soin, pas un détail.",
+        "points": [
+          "Hygiène des mains",
+          "Nettoyage et désinfection des espaces",
+          "Attention renforcée au bloc et en néonatologie"
+        ]
+      },
+      "staff": {
+        "title": "Personnel qualifié",
+        "text": "Des professionnels de santé au service des patients.",
+        "points": [
+          "Répartition claire des responsabilités",
+          "Présence continue, jour et nuit",
+          "Travail en équipe"
+        ]
+      }
+    },
+    "certTitle": "Certifications officielles",
+    "certEmpty": "Aucune certification n’est affichée pour le moment. Seuls des documents officiels et vérifiés seront publiés ici.",
+    "certAsk": "Pour toute question sur les autorisations ou agréments de la clinique, contactez-nous directement.",
+    "issuedBy": "Délivré par {issuer}, {year}"
+  },
+  "gallery": {
+    "title": "La clinique en images",
+    "intro": "Parcourez les espaces par catégorie.",
+    "notice": "Les photos marquées « Image d’illustration » ne montrent pas les locaux de la clinique. Elles seront remplacées par des photos réelles.",
+    "filterLabel": "Filtrer les images",
+    "categories": {
+      "all": "Tout",
+      "rooms": "Chambres",
+      "equipment": "Équipements",
+      "operating": "Bloc opératoire",
+      "reception": "Accueil",
+      "maternity": "Maternité",
+      "laboratory": "Laboratoire"
+    },
+    "open": "Agrandir : {title}",
+    "close": "Fermer",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "counter": "{current} sur {total}",
+    "dialog": "Visionneuse d’images"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "intro": "Les réponses utiles avant de venir ou d’appeler.",
+    "search": "Rechercher une question",
+    "searchPlaceholder": "Horaires, urgences, adresse...",
+    "clear": "Effacer la recherche",
+    "count": "{count, plural, =0 {Aucune question trouvée} one {# question} other {# questions}}",
+    "none": "Aucune réponse ne correspond à votre recherche. Essayez un autre mot, ou appelez la clinique : nous répondons à toute heure.",
+    "items": [
+      {
+        "q": "Quels sont les horaires d’ouverture ?",
+        "a": "La clinique est ouverte 24 heures sur 24, 7 jours sur 7, y compris le week-end et les jours fériés."
+      },
+      {
+        "q": "Comment prendre rendez-vous ?",
+        "a": "Appelez le 0558 42 42 42 ou le 020 65 31 31, à toute heure. Le rendez-vous est définitif une fois confirmé par la clinique."
+      },
+      {
+        "q": "La clinique assure-t-elle les urgences ?",
+        "a": "Oui, les urgences sont assurées 24h/24 et 7j/7. Si vous le pouvez, appelez en route pour que l’équipe prépare votre arrivée."
+      },
+      {
+        "q": "Où se trouve la clinique ?",
+        "a": "La clinique se situe à Hay Ennasr - Radar - Zone 11 - Chlef. La page Contact propose un lien vers l’itinéraire."
+      },
+      {
+        "q": "Quelles assurances sont acceptées ?",
+        "a": "Les accords peuvent évoluer. Appelez la clinique avant votre venue, en indiquant votre organisme et le service concerné : nous vous confirmerons les conditions de prise en charge."
+      }
+    ],
+    "moreTitle": "Votre question n’est pas dans la liste ?",
+    "moreText": "Appelez-nous, nous répondons à toute heure."
+  },
+  "contact": {
+    "title": "Contact et accès",
+    "intro": "Le plus rapide est d’appeler. Nous répondons 24h/24, 7j/7.",
+    "phoneTitle": "Par téléphone",
+    "whatsappTitle": "Par WhatsApp",
+    "whatsappText": "Pour une question simple ou un rendez-vous.",
+    "emailTitle": "Par e-mail",
+    "emailText": "Pour les demandes non urgentes.",
+    "followTitle": "Suivre la clinique",
+    "locationTitle": "Venir à la clinique",
+    "openMaps": "Ouvrir dans Google Maps",
+    "loadMap": "Afficher la carte",
+    "mapNote": "La carte est fournie par Google et se charge uniquement à votre demande.",
+    "mapTitle": "Carte Google Maps, recherche de la Clinique Ennasr à Chlef",
+    "emergencyTitle": "C’est une urgence ?",
+    "emergencyText": "Appelez immédiatement ou venez directement à la clinique."
+  },
+  "footer": {
+    "tagline": "Clinique privée à Chlef, ouverte jour et nuit.",
+    "clinic": "La clinique",
+    "care": "Se soigner",
+    "contact": "Contact",
+    "disclaimer": "Les informations de ce site sont générales et ne remplacent pas une consultation médicale.",
+    "rights": "© {year} Clinique Ennasr Chlef. Tous droits réservés.",
+    "stockNote": "Certaines photos sont des images d’illustration et ne montrent pas les locaux de la clinique."
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas",
+    "text": "Le lien est peut-être ancien ou incomplet. Revenez à l’accueil ou appelez la clinique.",
+    "home": "Revenir à l’accueil"
+  }
+}
