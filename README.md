@@ -48,6 +48,7 @@ npm run dev        # http://localhost:3000
 | --- | --- |
 | `npm run dev` | Development server |
 | `npm run build` | Production build |
+| `npm run build:static` | Plain files in `out/` for hosts without Node.js. Needs `NEXT_PUBLIC_SITE_URL` |
 | `npm start` | Serve the production build |
 | `npm run typecheck` / `npm run lint` | Static checks |
 | `npm run test:e2e` | Browser checks, with `npm start` running in another terminal. First time: `npx playwright install chromium` |
@@ -64,9 +65,11 @@ Copy `.env.example` to `.env.local`, or set the variables at your host. They are
 
 ## Deploy
 
+**GitHub Pages (current):** every push to `main` builds and publishes https://merouarh.github.io/ennasr/ through `.github/workflows/pages.yml`. In the repository settings, Pages > Source must be "GitHub Actions". The workflow runs `npm run build:static`, which writes plain files to `out/`. In this mode photos are not resized for small screens and security headers are not sent. For a custom domain, change `NEXT_PUBLIC_SITE_URL` in the workflow.
+
 **Vercel:** import the repository, add the variables above, deploy. No other setup is needed.
 
-**Your own server:** run `npm ci && npm run build && npm start` behind a reverse proxy with HTTPS. A Node.js server is required for language detection and image resizing, so plain file hosting is not enough.
+**Your own server:** run `npm ci && npm run build && npm start` behind a reverse proxy with HTTPS. For plain file hosting, use `npm run build:static` with `NEXT_PUBLIC_SITE_URL` set, and upload `out/`.
 
 After launch, submit `/sitemap.xml` in Google Search Console and create or claim the clinic's Google Business Profile.
 

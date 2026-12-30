@@ -4,6 +4,7 @@
  *   axe     every page and language in light and dark: WCAG 2.2 A/AA
  *   links   every internal link answers 200; SEO tags are unique and complete
  *   flows   language, theme, menu, filters, lightbox, FAQ, contact links, carousel, keyboard
+ * For the static build, set BASE_URL to its address including the folder, e.g. https://merouarh.github.io/ennasr
  * Run one group with: node scripts/qa.mjs layout   (axe also takes languages: axe fr,ar)
  */
 import { createRequire } from 'node:module';
@@ -11,6 +12,10 @@ import { chromium } from 'playwright';
 const { AxeBuilder } = createRequire(import.meta.url)('@axe-core/playwright');
 
 const base = process.env.BASE_URL ?? 'http://localhost:3000';
+/** Folder the site is served from, e.g. /ennasr on GitHub Pages. */
+const folder = new URL(base).pathname.replace(/\/$/, '');
+const trim = (url) => url.replace(/\/$/, '');
+const at = (end) => (url) => trim(url.pathname).endsWith(end);
 const only = process.argv[2];
 const widths = [320, 360, 390, 430, 768, 1024, 1280, 1440, 1920, 2560];
 const slugs = { home: ['', '', ''], about: ['a-propos', 'about'], specialities: ['specialites', 'specialities'], team: ['equipe-medicale', 'medical-team'], technology: ['equipements', 'equipment'], partners: ['accords-partenaires', 'partners'], quality: ['qualite', 'quality'], gallery: ['galerie', 'gallery'], faq: ['faq', 'faq'], contact: ['contact', 'contact'] };
@@ -115,7 +120,7 @@ async function links() {
   const seen = new Set(paths); const queue = [...paths]; const titles = new Map(); const descriptions = new Map();
   while (queue.length) {
     await pool(queue.splice(0), 8, async (path) => {
-      const res = await fetch(base + path, { redirect: 'manual' });
+      const res = await fetch(base + path, { redirect: folder ? 'follow' : 'manual' });
       if (res.status !== 200) return fail('links', `${path} answered ${res.status}`);
       const html = await res.text();
       const title = html.match(/<title>(.*?)<\/title>/)?.[1]; const desc = html.match(/<meta name="description" content="(.*?)"/)?.[1];
@@ -125,13 +130,24 @@ async function links() {
         ok('links', html.includes('rel="canonical"'), `${path} no canonical`);
         ok('links', (html.match(/hrefLang="[^"]+"[^>]*href="https/gi) ?? []).length >= 4, `${path} hreflang incomplete`);
       }
-      for (const [, href] of html.matchAll(/<a [^>]*?href="(\/[^"#?]*)/g)) if (!seen.has(href)) { seen.add(href); queue.push(href); }
+      for (const [, href] of html.matchAll(/<a [^>]*?href="(\/[^"#?]*)/g)) {
+        if (!href.startsWith(`${folder}/`)) { fail('links', `${path} links outside the site: ${href}`); continue; }
+        const next = trim(href.slice(folder.length)); if (!seen.has(next)) { seen.add(next); queue.push(next); }
+      }
     });
   }
   for (const f of ['/sitemap.xml', '/robots.txt', '/og.jpg', '/favicon.ico', '/icon.png']) ok('links', (await fetch(base + f)).status === 200, `${f} missing`);
   ok('links', (await fetch(`${base}/fr/nope`)).status === 404, 'unknown page is not a 404');
-  const root = await fetch(base, { redirect: 'manual', headers: { 'accept-language': 'ar' } });
-  ok('links', root.headers.get('location')?.endsWith('/ar'), `Arabic browser sent to ${root.headers.get('location')}`);
+  for (const [locale, expected] of [['ar-DZ', '/ar'], ['en-GB', '/en'], ['de-DE', '/fr']]) {
+    const ctx = await browser.newContext({ locale }); const page = await ctx.newPage();
+    await page.goto(base); await page.waitForURL(at(expected), { timeout: 8000 }).catch(() => fail('links', `${locale} browser sent to ${page.url()}`));
+    await ctx.close();
+  }
+  const lost = await browser.newPage();
+  for (const l of ['fr', 'ar', 'en']) {
+    await lost.goto(`${base}/${l}/nope`); await lost.locator('h1').waitFor({ timeout: 8000 }).catch(() => {});
+    ok('links', await lost.evaluate(() => document.documentElement.lang) === l && await lost.locator('h1').count() === 1, `${l} not found page is wrong`);
+  }
   console.log(`links: ${seen.size} internal URLs`);
 }
 
@@ -152,10 +168,10 @@ async function flows() {
       await page.goto(`${base}/fr/specialites/ecg`, { waitUntil: 'load' });
       await page.locator('header [aria-controls=lang-menu]').click();
       await page.locator('#lang-menu a[lang=ar]').click();
-      await page.waitForURL('**/ar/specialities/ecg');
+      await page.waitForURL(at('/ar/specialities/ecg'));
       ok(G, await page.evaluate(() => document.documentElement.dir) === 'rtl', 'language: dir not rtl after switch');
       await page.waitForFunction(() => document.title.includes('تخطيط'));
-      await page.goto(base); ok(G, page.url().endsWith('/ar'), `language: preference not kept, ${page.url()}`);
+      await page.goto(base); ok(G, trim(page.url()).endsWith('/ar'), `language: preference not kept, ${page.url()}`);
       ok(G, (await ctx.cookies()).some((c) => c.name === 'NEXT_LOCALE' && c.expires > Date.now() / 1000 + 86400), 'language: cookie is session only');
     }),
     run('theme', { colorScheme: 'dark', reducedMotion: 'no-preference' }, async (page) => {
@@ -165,7 +181,7 @@ async function flows() {
       await page.getByRole('button', { name: 'Activer le mode clair' }).click(); await page.waitForTimeout(700);
       ok(G, await theme() === 'light', 'theme: toggle failed');
       await page.reload(); ok(G, await theme() === 'light', 'theme: not persisted');
-      await page.getByRole('link', { name: 'La clinique', exact: true }).first().click(); await page.waitForURL('**/a-propos');
+      await page.getByRole('link', { name: 'La clinique', exact: true }).first().click(); await page.waitForURL(at('/a-propos'));
       ok(G, await theme() === 'light', 'theme: lost on navigation');
     }),
     ...['fr', 'ar'].map((l) => run(`menu ${l}`, phone, async (page) => {
@@ -180,13 +196,13 @@ async function flows() {
       await page.keyboard.press('Escape'); await dialog.waitFor({ state: 'detached' });
       ok(G, await opener.evaluate((n) => n === document.activeElement), `menu ${l}: focus not restored`);
       await opener.tap(); await dialog.waitFor(); await dialog.locator('nav a').nth(8).tap();
-      await page.waitForURL('**/faq'); await dialog.waitFor({ state: 'detached' });
+      await page.waitForURL(at('/faq')); await dialog.waitFor({ state: 'detached' });
     })),
     run('more menu', {}, async (page) => {
       await page.goto(`${base}/en`, { waitUntil: 'load' });
       const b = page.locator('[aria-controls=more-menu]'); await b.focus(); await page.keyboard.press('Enter'); await page.locator('#more-menu').waitFor();
       await page.keyboard.press('Escape'); await page.locator('#more-menu').waitFor({ state: 'detached' });
-      await b.click(); await page.locator('#more-menu a').first().click(); await page.waitForURL('**/gallery');
+      await b.click(); await page.locator('#more-menu a').first().click(); await page.waitForURL(at('/gallery'));
     }),
     run('doctors', {}, async (page) => {
       await page.goto(`${base}/en/medical-team`, { waitUntil: 'load' });

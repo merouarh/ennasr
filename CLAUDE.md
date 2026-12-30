@@ -14,6 +14,7 @@ Website of a real clinic. Full brief: PROMPT.md. Setup and content guide: README
 ## Architecture
 
 - Next.js 16 App Router, static for every locale. Request interception lives in `src/proxy.ts` (not middleware.ts). Next 16 differs from older versions: read `node_modules/next/dist/docs` before using an API.
+- Two builds: `npm run build` (Node server) and `npm run build:static` (GitHub Pages, no proxy, served from `/ennasr`). Never hard-code root paths such as `/logo/x.png` in components: import images, use `Link`. `scripts/build-static.mjs` reads the address table in `routing.ts`, so keep its one-line-per-page format.
 - Server Components by default. Add `'use client'` only for interaction. Client components can read only the message namespaces passed in `src/app/[locale]/layout.tsx`.
 - Facts in `src/config/clinic.ts`, structured content in `src/data`, interface texts in `src/messages`. No hard-coded copy in components.
 - Links: use `Link` from `@/i18n/navigation` with internal route names. New routes go in `src/i18n/routing.ts`, `nav-items.ts`, `sitemap.ts`, `meta` in the three message files, and `slugs` in `scripts/qa.mjs`.
